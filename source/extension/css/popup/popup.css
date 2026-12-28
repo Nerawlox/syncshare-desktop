@@ -1,0 +1,994 @@
+html {
+    /* без этого overflow с body «переезжает» на viewport и не клипает контент,
+       а Хром растягивает окно попапа под скролл-высоту документа */
+    overflow: hidden;
+}
+
+#popup {
+    width: 300px;
+    height: 450px;
+    /* контент выше 450px скроллится внутри, а не раздувает окно попапа */
+    overflow-y: auto;
+}
+
+#container {
+    --page-height: 402px;
+    width: 290px;
+    /* при появлении скроллбара не вылезать за клиентскую ширину body */
+    max-width: 100%;
+    /* вертикальное центрирование: в отличие от align-items-center
+       не обрезает верх, когда контент выше окна попапа */
+    margin: auto 0;
+}
+
+/* компактный шрифт, чтобы страница настроек умещалась в окно 300×450 без скролла */
+#settings-page {
+    font-size: 0.9rem;
+}
+
+#settings-page .form-control {
+    font-size: 0.9rem;
+}
+
+.settings-header {
+    display: grid;
+    grid-template-columns: 34px 1fr 34px;
+    align-items: center;
+}
+
+.btn-back {
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: none;
+    border-radius: 50%;
+    color: var(--bs-body-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-back:hover {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.section-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--bs-secondary-color);
+    margin: 8px 2px 2px;
+}
+
+.info-btn {
+    border: none;
+    background: none;
+    padding: 0 2px;
+    align-self: center;
+    color: var(--bs-primary);
+}
+
+.tooltip-ai {
+    --bs-tooltip-max-width: 240px;
+}
+
+i.icon-active {
+    color: #26b916;
+}
+
+i.icon-inactive {
+    color: #bf4eef;
+}
+
+#logo {
+    width: 45%;
+    height: auto;
+}
+
+.main-logo,
+.main-auth-actions {
+    margin-top: 24px;
+}
+
+.main-brand {
+    margin-top: 16px;
+}
+
+.main-brand {
+    padding-bottom: 8px;
+}
+
+/* Если не хватает места, сначала сокращаем отступы, затем размер логотипа. */
+.compact-main:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    max-height: var(--page-height);
+}
+
+.compact-main .main-logo {
+    min-height: 48px;
+}
+
+.compact-main #logo {
+    min-height: 0;
+    object-fit: contain;
+}
+
+.compact-main .main-logo,
+.compact-main .main-brand,
+.compact-main .main-auth-actions {
+    margin-top: 8px;
+}
+
+.compact-main .main-brand {
+    padding-bottom: 0;
+}
+
+.compact-main .main-brand h5 {
+    margin-bottom: 4px;
+}
+
+.compact-main #registration-link {
+    margin-top: 4px !important;
+}
+
+.compact-main.signed-in #username-container {
+    font-size: 0.75rem;
+    line-height: 1.05;
+}
+
+#username-container {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+#username {
+    min-width: 0;
+}
+
+#login-page:not([hidden]) {
+    display: grid;
+    min-height: var(--page-height);
+    grid-template-rows: auto 1fr auto;
+}
+
+.login-content {
+    align-self: center;
+}
+
+#login-status {
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.text-icon {
+    font-size: 14px;
+    vertical-align: baseline;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+#main-page [hidden],
+#login-page [hidden] {
+    display: none !important;
+}
+
+#quiz-ui.dropdown-item,
+#settings-quiz-ui.dropdown-item {
+    min-height: 2rem;
+}
+
+.native-main:not(.signed-in) .solutions-mode:empty + .main-auth-actions {
+    margin-inline: 8px;
+}
+
+#login-heading {
+    grid-column: 2;
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.btn-back:focus-visible {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: 2px;
+}
+
+/* Режим доступен и в сборках без экрана аккаунта. */
+#main-page #logo {
+    max-width: 82px;
+}
+
+#main-page .main-auth-actions {
+    margin-top: 12px;
+}
+
+.solutions-mode:not(:empty) {
+    margin-top: 6px;
+}
+
+/* Возврат к подсказкам занимает прежнюю строку выбора режима под названием. */
+.btn.solutions-open {
+    --bs-btn-color: #134a9d;
+    --bs-btn-bg: #edf4ff;
+    --bs-btn-hover-color: #134a9d;
+    --bs-btn-hover-bg: #dfebff;
+    --bs-btn-active-bg: #d6e5ff;
+    --bs-btn-focus-shadow-rgb: 13, 110, 253;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 40px;
+    border-radius: 10px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.solutions-open::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-top: 2px solid;
+    border-right: 2px solid;
+    transform: rotate(45deg);
+}
+
+.solutions-explanation,
+.solutions-recommend {
+    background: #edf4ff;
+    color: #134a9d;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
+
+.solutions-recommend {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 4px;
+    padding: 6px;
+}
+
+.solutions-recommend .btn,
+.solutions-recommend [role="alert"] {
+    grid-column: 1 / -1;
+}
+
+.solutions-recommend [role="alert"]:empty {
+    display: none;
+}
+
+.solutions-mode .solutions-notice {
+    padding-top: 6px;
+}
+
+.solutions-reload button {
+    display: block;
+    margin-top: 3px;
+    font-size: inherit;
+}
+
+.solutions-mode:not(:empty) ~ #info-section {
+    margin-top: 6px !important;
+}
+
+.solutions:not([hidden]) {
+    height: var(--page-height);
+    display: flex;
+    flex-direction: column;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
+
+.solutions-header,
+.solutions-nav,
+.solutions-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+}
+
+.solutions-title {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    min-height: 36px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #134a9d;
+}
+
+.solutions-guide {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 32px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.solutions-guide:is(:hover, :focus-visible) .solutions-beta {
+    text-decoration: underline;
+}
+
+.solutions-beta {
+    color: #164996;
+    background: #d6e5ff;
+    font-size: 0.69rem;
+    padding: 1px 5px;
+    border-radius: 5px;
+}
+
+.solutions-nav:not(:empty) {
+    border-block: 1px solid var(--bs-border-color);
+    margin-block: 6px 10px;
+    text-align: center;
+}
+
+.solutions-nav button:disabled {
+    opacity: 0.3;
+}
+
+.solutions-content {
+    flex: 1;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    min-height: 0;
+    padding: 2px;
+    scrollbar-width: thin;
+    color: #17243b;
+}
+
+.solutions-standby {
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.solutions-standby > div + div {
+    margin-top: 6px;
+    font-size: 0.9em;
+}
+
+.solutions-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    justify-items: start;
+    padding: 6px 2px 12px;
+}
+
+.solutions-quiz-heading {
+    width: 100%;
+    padding-block: 12px;
+    border-block: 1px solid var(--bs-border-color);
+    user-select: text;
+}
+
+.solutions-quiz-name {
+    font-weight: 650;
+    font-size: 1.15rem;
+    line-height: 1.35;
+}
+
+.solutions-course-name {
+    color: #53647a;
+    margin-top: 5px;
+}
+
+.solutions-quiz-ready {
+    color: #096644;
+    font-weight: 600;
+}
+
+.solutions-completion:empty,
+.solutions-service:empty {
+    display: none;
+}
+
+.solutions-completion:not(:empty) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    background: #edf4ff;
+    color: #164996;
+    font-weight: 550;
+    padding: 10px 12px;
+    border-radius: 10px;
+}
+
+.solutions-completion strong {
+    font-size: 1.35rem;
+}
+
+.solutions-service:not(:empty) {
+    color: #703b01;
+    background: #fff3da;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.solutions-overview .solutions-unsupported a {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.solutions-unsupported {
+    border-left: 4px solid #d78312;
+    background: #fff3da;
+    color: #703b01;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.solutions-unsupported > :last-child {
+    margin-top: 3px;
+    font-size: 0.9em;
+}
+
+.solutions-hint,
+.solutions-notice:not(:empty) {
+    color: #674606;
+    font-size: 0.76rem;
+    line-height: 1.3;
+    padding-bottom: 6px;
+}
+
+.solutions-question {
+    background: #f1f4f8;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+}
+
+.solutions-caption {
+    display: block;
+    font-size: 0.73rem;
+    color: #53647a;
+    text-transform: uppercase;
+    font-weight: 650;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+}
+
+.solutions-question > div {
+    white-space: pre-wrap;
+    user-select: text;
+}
+
+.solutions-question details {
+    margin-top: 6px;
+}
+
+.solutions-expand[aria-expanded="true"] {
+    position: sticky;
+    top: 0;
+    display: block;
+    width: 100%;
+    background: #f1f4f8;
+    text-align: left;
+    line-height: 2;
+}
+
+@media (pointer: coarse) {
+    /* В мобильной шторке стандартный popup остаётся по центру доступной области. */
+    html {
+        display: flex;
+        height: 100%;
+    }
+
+    #popup {
+        margin: auto;
+        max-width: 100%;
+    }
+
+    #quiz-ui.dropdown-item,
+    #settings-quiz-ui.dropdown-item,
+    .solutions .btn,
+    .solutions-guide,
+    .solutions-sources button,
+    .solutions summary,
+    .solutions-nav button,
+    .solutions-mode button,
+    .btn.solutions-open,
+    .solutions-reload button {
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
+
+.solutions-question img {
+    max-width: 100%;
+    background: white;
+    margin-block: 6px;
+}
+
+.solutions-clamped {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.solutions-open-sidebar {
+    margin-block: 4px;
+}
+
+/* Chromium начинает автоподбор размера с 25×25. Если сразу ограничить высоту
+   размером окна, браузер так и не увидит исходные 300×450. Учитываем высоту
+   шторки начиная с самой низкой поддерживаемой альбомной раскладки. */
+@media (pointer: coarse) and (min-height: 180px) {
+    #popup {
+        max-height: 100dvh;
+    }
+}
+
+#popup.mobile-solutions {
+    overflow: hidden;
+}
+
+/* В более широкой шторке вопросы занимают всё доступное место. */
+@media (min-width: 300px) {
+    #popup.mobile-solutions {
+        width: 100%;
+    }
+}
+
+@media (min-height: 180px) {
+    #popup.mobile-solutions {
+        height: 100vh;
+        height: 100dvh;
+    }
+}
+
+.mobile-solutions #container {
+    width: 100%;
+    max-width: 640px;
+    min-width: 0;
+    height: 100%;
+    margin: 0 auto;
+    padding: 12px 16px !important;
+    padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+        max(12px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)) !important;
+}
+
+.mobile-solutions .solutions:not([hidden]) {
+    height: 100%;
+}
+
+.mobile-solutions .solutions-content {
+    min-width: 0;
+}
+
+.mobile-solutions .solutions-header .btn-back,
+.mobile-solutions .solutions-nav .btn-back {
+    flex: 0 0 44px;
+    height: 44px;
+}
+
+.mobile-solutions .solutions-title {
+    min-width: 0;
+}
+
+/* В альбомной ориентации оставляем для прокрутки весь экран под одной строкой. */
+@media (min-width: 540px) and (max-height: 450px) {
+    .mobile-solutions .solutions:not([hidden]) {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+        grid-template-rows: auto minmax(0, 1fr);
+        gap: 8px 16px;
+    }
+
+    .mobile-solutions .solutions-nav:not(:empty) {
+        margin: 0;
+        border: 0;
+    }
+
+    .mobile-solutions .solutions-content {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+}
+
+#popup.quiz-sidebar {
+    width: 100%;
+    height: 100vh;
+}
+
+.quiz-sidebar #container {
+    width: 100%;
+    --page-height: calc(100vh - 20px);
+    padding: 10px 12px !important;
+}
+
+.quiz-sidebar .solutions {
+    font-size: 0.96rem;
+}
+
+.quiz-sidebar .solutions-clamped {
+    -webkit-line-clamp: 5;
+}
+
+.quiz-sidebar .solutions-nav {
+    padding-block: 7px;
+    gap: 12px;
+}
+
+.quiz-sidebar .solutions-nav select {
+    max-width: 240px;
+    min-width: 0;
+}
+
+.quiz-sidebar .solutions-content {
+    scrollbar-gutter: stable;
+    padding-inline: 2px 6px;
+}
+
+.solutions-hint:empty {
+    display: none;
+}
+
+.solutions-ai {
+    background: #f3f1ff;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.solutions-ai-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    color: #5532a5;
+    font-weight: 650;
+    margin-bottom: 4px;
+}
+
+.solutions-confirm {
+    padding: 10px;
+    background: white;
+    border: 1px solid #dbd3fa;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.solutions-confirm > :first-child {
+    margin-bottom: 8px;
+}
+
+.solutions-confirm label {
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.solutions-ai > :only-child.btn,
+.solutions-ai > .btn-outline-primary {
+    width: 100%;
+}
+
+.solutions-ai:has(> :only-child.btn) {
+    padding: 0;
+}
+
+.solutions-reasoning,
+.solutions-value {
+    white-space: pre-wrap;
+    user-select: text;
+}
+
+.solutions-sources {
+    display: flex;
+    position: sticky;
+    top: -2px;
+    z-index: 1;
+    gap: 5px;
+    padding-block: 4px 7px;
+    background: var(--bs-body-bg);
+}
+
+/* В низкой шторке закреплённые вкладки могут перекрыть последнюю кнопку ответа. */
+@media (max-height: 260px) {
+    .mobile-solutions #container {
+        padding-block: max(4px, env(safe-area-inset-top)) max(4px, env(safe-area-inset-bottom)) !important;
+    }
+
+    .mobile-solutions .solutions-nav:not(:empty) {
+        margin-block: 0;
+    }
+
+    .mobile-solutions .solutions-sources,
+    .mobile-solutions .solutions-expand[aria-expanded="true"] {
+        position: static;
+    }
+}
+
+.solutions-sources button,
+.solutions-source-title {
+    background: #eff3f8;
+    border: 0;
+    border-radius: 7px;
+    min-width: 0;
+    color: #43536b;
+    font-weight: 600;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    padding: 7px 5px;
+    flex: 1 1 auto;
+}
+
+.solutions-sources button[aria-pressed="true"] {
+    background: #145cd0;
+    color: white;
+}
+
+.solutions-sources [data-source="submission"][aria-pressed="true"] {
+    background: #37445d;
+}
+
+.solutions-source-title {
+    background: none;
+    color: #124eae;
+    font-size: 0.97rem;
+    padding: 0;
+}
+
+.solutions-group[data-source="submission"] .solutions-source-title {
+    color: #37445d;
+}
+
+.solutions-explainer {
+    color: #475a72;
+    font-size: 0.82rem;
+    margin-bottom: 8px;
+}
+
+.solutions-answer {
+    margin-bottom: 8px;
+    border: 1px solid #dce3ed;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fff;
+}
+
+.solutions-ai .solutions-answer {
+    margin-block: 8px 0;
+    border-color: #dbd3fa;
+}
+
+.solutions-group[data-source="submission"] .solutions-answer {
+    background: #f8fafc;
+}
+
+.solutions-position {
+    color: #476285;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.solutions-value,
+.solutions-controls,
+.solutions-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+}
+
+.solutions-value > * {
+    max-width: 100%;
+}
+
+.solutions-label {
+    font-weight: 600;
+}
+
+.solutions-pair-arrow,
+.solutions-target {
+    color: #43536b;
+}
+
+.solutions-choice {
+    color: #263d5a;
+}
+
+.solutions-answer pre {
+    white-space: pre-wrap;
+    background: #f5f7fb;
+    margin-block: 4px;
+    padding: 6px;
+    user-select: text;
+}
+
+.solutions-controls {
+    margin-top: 8px;
+    font-size: 0.78rem;
+    color: #526379;
+}
+
+.solutions-controls button {
+    margin-left: auto;
+    min-width: 94px;
+}
+
+.solutions-meta {
+    flex: 1 1 85px;
+}
+
+.solutions-status {
+    border-radius: 6px;
+    color: #495970;
+    background: #edf1f7;
+    font-weight: 600;
+    padding: 3px 7px;
+}
+
+.solutions-status.is-correct {
+    background: #def6e9;
+    color: #096044;
+}
+
+.solutions-status.is-incorrect {
+    background: #ffe5e8;
+    color: #a31935;
+}
+
+.solutions-status.is-partial {
+    background: #fff1ce;
+    color: #794508;
+}
+
+.solutions-controls .solutions-applied:disabled {
+    opacity: 1;
+    color: #154eac;
+    border-color: #ccddfb;
+    background: #eef5ff;
+}
+
+.solutions-count {
+    font-variant-numeric: tabular-nums;
+}
+
+.quiz-sidebar .solutions-sources button {
+    font-size: 0.86rem;
+}
+
+.quiz-sidebar .solutions-question,
+.quiz-sidebar .solutions-answer {
+    padding: 12px;
+}
+
+/* Без страницы аккаунта вместо стрелки «Назад» справа доступно меню. */
+#settings-page .settings-header h5 {
+    grid-column: 2;
+}
+
+#popup:has(#settings-page:not([hidden])) #container {
+    padding-block: 8px !important;
+}
+
+.quiz-ui {
+    max-width: 380px;
+    margin: 0 auto;
+    font-size: 0.875rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.quiz-ui-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.quiz-ui-header h1 {
+    margin: 0;
+    flex: 1;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.quiz-ui fieldset {
+    display: grid;
+    gap: 5px;
+}
+
+.quiz-ui-tabs {
+    display: flex;
+    border-radius: 8px;
+    padding: 3px;
+    background: var(--bs-tertiary-bg);
+}
+
+.quiz-ui-tabs button {
+    flex: 1;
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+    padding: 5px 0;
+    font-size: 0.8125rem;
+}
+
+.quiz-ui-tabs button[aria-pressed="true"] {
+    background: var(--bs-body-bg);
+    box-shadow: var(--bs-box-shadow-sm);
+    color: #0951b9;
+    font-weight: 600;
+}
+
+.quiz-ui-description,
+.quiz-ui-feedback {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--bs-secondary-color);
+}
+
+.quiz-ui label {
+    display: flex;
+    gap: 8px;
+    padding: 6px 9px;
+    align-items: baseline;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.quiz-ui label:has(:checked) {
+    border-color: var(--bs-primary);
+    background: #edf4ff;
+}
+
+.quiz-ui small {
+    display: block;
+    color: var(--bs-secondary-color);
+    font-size: 0.75rem;
+    font-weight: 400;
+    margin-top: 2px;
+}
+
+.quiz-ui-feedback a {
+    display: block;
+    padding: 3px 0;
+    font-size: 0.8125rem;
+}
+
+.quiz-ui [role="alert"]:empty,
+.quiz-ui-feedback:has(+ [role="alert"]:not(:empty)) {
+    display: none;
+}
+
+@media (pointer: coarse) {
+    #popup:has(.quiz-ui) #container {
+        padding: 8px 16px !important;
+    }
+
+    .quiz-ui button,
+    .quiz-ui label,
+    .quiz-ui-feedback a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .quiz-ui label {
+        padding-block: 3px;
+    }
+
+    .quiz-ui-feedback a {
+        display: grid;
+        place-items: center;
+    }
+}

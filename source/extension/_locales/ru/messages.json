@@ -1,0 +1,644 @@
+{
+    "extensionDescription": {
+        "message": "Позволяет узнать правильные ответы на тесты в Moodle."
+    },
+    "answersPrompt": {
+        "message": "Условие"
+    },
+    "answersPromptInMoodle": {
+        "message": "Смотрите условие в Moodle."
+    },
+    "answersImageLoading": {
+        "message": "Открываем изображение…"
+    },
+    "answersQuizOverview": {
+        "message": "Обзор теста"
+    },
+    "answersQuizSummary": {
+        "message": "Сводка попытки"
+    },
+    "answersQuizReview": {
+        "message": "Разбор попытки"
+    },
+    "answersQuizAttempt": {
+        "message": "Попытка теста"
+    },
+    "answersQuizCourse": {
+        "message": "Курс «$1»"
+    },
+    "answersQuizReady": {
+        "message": "Страница распознана"
+    },
+    "answersQuizCompletions": {
+        "message": "Попытки в базе SyncShare"
+    },
+    "answersCompletionsError": {
+        "message": "Не удалось загрузить число попыток."
+    },
+    "answersCheckAgain": {
+        "message": "Проверить ещё раз"
+    },
+    "answersMaintenance": {
+        "message": "В SyncShare идут технические работы. Ответы могут быть временно недоступны."
+    },
+    "answersBusy": {
+        "message": "Сейчас высокая нагрузка. Загрузка ответов может занять больше времени."
+    },
+    "answersServiceError": {
+        "message": "Не удалось связаться с SyncShare. Проверьте подключение к интернету."
+    },
+    "answersParallelAttempts": {
+        "message": "SyncShare обнаружил смену теста или аккаунта. Если открыто несколько попыток, работайте с одной за раз."
+    },
+    "answersQuizIncompatible": {
+        "message": "Не удалось распознать страницу теста"
+    },
+    "answersQuizError": {
+        "message": "Не удалось прочитать страницу теста"
+    },
+    "answersQuizHelp": {
+        "message": "Если вы считаете, что эта страница должна поддерживаться, сообщите нам об этом."
+    },
+    "answersQuizSupport": {
+        "message": "Связаться с поддержкой"
+    },
+    "answersQuizSummaryHint": {
+        "message": "Вы на странице перед отправкой теста. Чтобы посмотреть подсказки, вернитесь к вопросам в Moodle."
+    },
+    "answersQuizReviewHint": {
+        "message": "Попытка завершена. Результаты можно посмотреть в Moodle."
+    },
+    "answersSecureSidebar": {
+        "message": "Тест может открыться в отдельном окне. В этом случае подсказки появятся в боковой панели окна с обзором теста."
+    },
+    "answersSecurePopup": {
+        "message": "Тест может открыться в отдельном окне. В этом случае переключитесь на окно с обзором теста и откройте там SyncShare."
+    },
+    "answersSecureRetryHint": {
+        "message": "Если попытка уже открыта, попробуйте подключиться снова. Если вопросы не появились, обновите страницу в окне с попыткой."
+    },
+    "answersSecureWindow": {
+        "message": "Тест открыт в отдельном окне"
+    },
+    "answersSecureFocus": {
+        "message": "Перейти к тесту"
+    },
+    "answersStandby": {
+        "message": "Здесь появятся ответы"
+    },
+    "answersStandbySidebar": {
+        "message": "Начните или продолжите попытку в Moodle. Панель сама покажет текущий вопрос."
+    },
+    "answersStandbyPopup": {
+        "message": "Начните или продолжите попытку в Moodle, затем откройте SyncShare."
+    },
+    "answersDisconnected": {
+        "message": "Нет связи со страницей теста. Проверьте доступ SyncShare к сайту."
+    },
+    "answersReconnect": {
+        "message": "Подключиться снова"
+    },
+    "answersConnecting": {
+        "message": "Проверяем страницу теста…"
+    },
+    "answersSources": {
+        "message": "Источник ответов"
+    },
+    "answersStatistics": {
+        "message": "Ответы из других попыток"
+    },
+    "answersCount": {
+        "message": "Попыток · $1"
+    },
+    "answersPair": {
+        "message": "Пара $1"
+    },
+    "answersGap": {
+        "message": "Пропуск $1"
+    },
+    "answersOption": {
+        "message": "Вариант $1"
+    },
+    "answersUnknown": {
+        "message": "Нет оценки"
+    },
+    "answersWasChecked": {
+        "message": "Выбирали"
+    },
+    "answersWasUnchecked": {
+        "message": "Не выбирали"
+    },
+    "answersAi": {
+        "message": "Ответ ИИ"
+    },
+    "answersUnsupportedOption": {
+        "message": "Вопрос $1 · вручную"
+    },
+    "answersUnsupported": {
+        "message": "Вопрос $1 не поддерживается"
+    },
+    "answersUnsupportedHint": {
+        "message": "Для этого типа пока нет подсказок. Ответьте в Moodle вручную."
+    },
+    "answersManualQuestion": {
+        "message": "Вопрос $1 · ручной ввод"
+    },
+    "answersManualHint": {
+        "message": "ИИ может дать объяснение. Введите ответ в Moodle самостоятельно."
+    },
+    "answersPreviousAi": {
+        "message": "Предыдущий ответ ИИ"
+    },
+    "answersSidebar": {
+        "message": "Открыть боковую панель"
+    },
+    "answersPanelError": {
+        "message": "Не удалось открыть панель. Ответы доступны в этом окне."
+    },
+    "answersClassic": {
+        "message": "На этом сайте выбран показ на странице теста. Нажмите «Изменить», чтобы открыть подсказки в SyncShare."
+    },
+    "answersExpand": {
+        "message": "Показать весь вопрос"
+    },
+    "answersCollapse": {
+        "message": "Свернуть вопрос"
+    },
+    "answersImages": {
+        "message": "Изображения ($1)"
+    },
+    "answersImage": {
+        "message": "Изображение $1"
+    },
+    "answersImageUnavailable": {
+        "message": "Превью недоступно. Изображение можно посмотреть в Moodle."
+    },
+    "answersPopup": {
+        "message": "Подсказки"
+    },
+    "answersOpen": {
+        "message": "Открыть подсказки"
+    },
+    "answersChange": {
+        "message": "Изменить"
+    },
+    "answersDismiss": {
+        "message": "Закрыть рекомендацию"
+    },
+    "answersEnableSite": {
+        "message": "Включить для этого сайта"
+    },
+    "answersRecommend": {
+        "message": "Если палочки не видны, откройте подсказки в SyncShare."
+    },
+    "answersAutomatic": {
+        "message": "На этом сайте подсказки автоматически открываются в SyncShare."
+    },
+    "answersSwitched": {
+        "message": "Не удалось показать подсказки на странице теста. Мы изменили способ отображения для этого сайта."
+    },
+    "answersSwitchFailed": {
+        "message": "Не удалось показать подсказки на странице теста. Они доступны здесь, но сохранить выбор для сайта не удалось."
+    },
+    "answersSaveError": {
+        "message": "Не удалось сохранить режим. Попробуйте ещё раз."
+    },
+    "answersLoading": {
+        "message": "Загружаем ответы…"
+    },
+    "answersFailed": {
+        "message": "Не удалось применить ответ. Проверьте, что поле ещё доступно в Moodle."
+    },
+    "answersStale": {
+        "message": "Вопрос изменился. Найдите его заново."
+    },
+    "answersUnavailable": {
+        "message": "На странице попытки не удалось найти вопросы."
+    },
+    "answersRefresh": {
+        "message": "Найти вопросы"
+    },
+    "answersPrevious": {
+        "message": "Предыдущий вопрос"
+    },
+    "answersNext": {
+        "message": "Следующий вопрос"
+    },
+    "answersQuestion": {
+        "message": "Вопрос $1"
+    },
+    "answersReloadHint": {
+        "message": "Сохраните ответы и обновите страницу теста Moodle, чтобы изменения вступили в силу."
+    },
+    "answersReload": {
+        "message": "Обновить страницу"
+    },
+    "answersReloadFailed": {
+        "message": "Обновите страницу вручную."
+    },
+    "answersLoadError": {
+        "message": "Не удалось загрузить ответы."
+    },
+    "answersRetry": {
+        "message": "Повторить"
+    },
+    "answersCorrect": {
+        "message": "Верно"
+    },
+    "answersPartial": {
+        "message": "Частично верно"
+    },
+    "answersIncorrect": {
+        "message": "Неверно"
+    },
+    "answersManual": {
+        "message": "Только просмотр"
+    },
+    "answersCheck": {
+        "message": "Выбрать"
+    },
+    "answersUncheck": {
+        "message": "Не выбирать"
+    },
+    "answersShowCode": {
+        "message": "Посмотреть код"
+    },
+    "answersApply": {
+        "message": "Применить"
+    },
+    "answersApplied": {
+        "message": "Применено"
+    },
+    "answersCopied": {
+        "message": "Скопировано"
+    },
+    "answersCopyError": {
+        "message": "Скопируйте вручную"
+    },
+    "magicMenuSuggestions": {
+        "message": "Рекомендации"
+    },
+    "magicMenuSubmissions": {
+        "message": "Статистика"
+    },
+    "gotIt": {
+        "message": "Принято"
+    },
+    "donate": {
+        "message": "Поддержать"
+    },
+    "changelogTitle": {
+        "message": "SyncShare: Обновление"
+    },
+    "changelogContent": {
+        "message": "Что нового?<br><br>– Добавлена возможность заранее посмотреть список вопросов теста, а также ответы и статистику*.<br>– Предприняты дополнительные меры против дектирования расширения.<br>– Исправлены некоторые ошибки и улучшена общая стабильность расширения.<br><br>* Станет доступно в ближайщее время пользователям расширенной версии.</br></br>P.S. Если вы сталкиваетесь с блокировкой расширения в вашей Moodle системе, то свяжитесь с нами по адресу syncshare.ext@gmail.com</br></br>P.P.S. Подробнее о возможностях расширенной версии можно узнать <b><a href=\"https://syncshare.naloaty.me/docs/account/features/\" target=\"_blank\">туть</a>.</b>"
+    },
+    "serviceUnreachableTitle": {
+        "message": "SyncShare: Что-то пошло не так..."
+    },
+    "serviceUnreachableContent": {
+        "message": "Не удалось проверить статус сервиса SyncShare.<br><br>Возможные причины:<br>– Ваше подключение к интернету слишком медленное;<br>– В данный момент сервис SyncShare перегружен;<br>– Ваш интернет провайдер блокирует доступ к сервису SyncShare;<br>– В данный момент происходит техническое обслуживание сервиса SyncShare;<br>– Мы где-то накосячили – исправим как только, так сразу ;)<br><br>Что можно сделать?<br>– Попробуйте перезагрузить страницу, чтобы проверить статус ещё раз;<br> – Попробуйте использовать прокси-сервер или VPN; <br>– Свяжитесь с нами: support@syncshare.ru (приложите к письму файл диагностики: Меню -> «Диагностика» -> «Скачать»)."
+    },
+    "highDemandTitle": {
+        "message": "SyncShare: Высокая нагрузка"
+    },
+    "highDemandContent": {
+        "message": "В данный момент сервисы SyncShare испытывают большую нагрузку, в связи с чем расширение может частично не работать. Спасибо за понимание.<br><br>P.S. К сожалению, мы не можем позволить себе масштабирование инфраструктуры SyncShare из-за недостатка финансирования. Однако если Вам нравится данное расширение, и Вы хотите поддержать дальнейшую работу и развитие проекта, то сделать это можно <b><a href=\"https://syncshare.naloaty.me/#donation\" target=\"_blank\">здесь</a></b> или нажав на кнопку ниже, а также в меню настроек.<br>"
+    },
+    "maintenanceTitle": {
+        "message": "SyncShare: Технические работы"
+    },
+    "maintenanceContent": {
+        "message": "В данный момент ведутся технические работы по улучшению сервисов SyncShare. Расширение может не работать в течение некоторого периода времени. Спасибо за понимание."
+    },
+    "update": {
+        "message": "Обновить"
+    },
+    "updateAvailableTitle": {
+        "message": "SyncShare: Доступно обновление"
+    },
+    "updateAvailableContent": {
+        "message": "Сообщаем, что уже в течение некоторого времени доступна новая версия SyncShare. По какой-то причине Ваш браузер не установил обновление автоматически. Рекомендуем выполнить обновление вручную, поскольку текущая версия скоро перстанет работать."
+    },
+    "installTitle": {
+        "message": "SyncShare: (づ｡◕‿‿◕｡)づ"
+    },
+    "installContent": {
+        "message": "Привет!<br><br>Благодарим за установку нашего веб-расширения. Чтобы узнать обо всех возможностях SyncShare, крайне рекомендуем ознакомиться с документацией по <b><a href=\"https://syncshare.naloaty.me/docs\" target=\"_blank\">ссылке</a></b>.<br><br>P.S. Ссылка на документацию всегда доступна в меню <b><a href=\"https://syncshare.naloaty.me/docs/features/settings/\" target=\"_blank\">настроек</a></b>."
+    },
+    "parallelAttemptsTitle": {
+        "message": "SyncShare: Критическая ошибка"
+    },
+    "parallelAttemptsContent": {
+        "message": "Судя по внутреннему состоянию SyncShare, Вы пытаетесь решать несколько тестов одновременно. Мы <b>крайне не рекомендуем</b> этого делать, т.к. это приведет к некорректной работе SyncShare.<br><br>Спасибо за понимание.<br><br>P.S. Если Вы считаете, что данное сообщение появилось ошибочно, то просим сообщить об этом по адресу, указанному в меню настроек."
+    },
+    "syncshare": {
+        "message": "SyncShare"
+    },
+    "checkingStatusContent": {
+        "message": "Проверка статуса..."
+    },
+    "serviceReachableContent": {
+        "message": "Сервис доступен!"
+    },
+    "headHuntContent": {
+        "message": "Привет! Если у ты умеешь в JavaScript и Node.js, а также у тебя есть желание как либо улучшить SyncShare, то просим и жалуем по адресу \uD83D\uDC49 syncshare.ext@gmail.com \uD83D\uDC48"
+    },
+    "proStatusNotAvailable": {
+        "message": "Доступен только базовый функционал."
+    },
+    "invalidLoginOrPassword": {
+        "message": "Неверный логин или пароль"
+    },
+    "authHeading": {
+        "message": "Вход в SyncShare"
+    },
+    "authUsername": {
+        "message": "Логин или email"
+    },
+    "authPassword": {
+        "message": "Пароль"
+    },
+    "authOneTest": {
+        "message": "Только на один тест"
+    },
+    "authSubmit": {
+        "message": "Войти"
+    },
+    "authBack": {
+        "message": "Назад"
+    },
+    "webAuthRetry": {
+        "message": "Начать вход заново"
+    },
+    "authSignInViaWebsite": {
+        "message": "Войти через сайт"
+    },
+    "authUsePassword": {
+        "message": "Войти по паролю"
+    },
+    "webAuthPending": {
+        "message": "Если вкладка потерялась или вход не завершился, начните ещё раз"
+    },
+    "webAuthCancelled": {
+        "message": "Вход отменён. Можно попробовать снова"
+    },
+    "webAuthInvalidCallback": {
+        "message": "Получен некорректный ответ от личного кабинета. Попробуйте снова"
+    },
+    "webAuthInterrupted": {
+        "message": "Вход прерван или время ожидания истекло. Начните заново"
+    },
+    "authRateLimited": {
+        "message": "Слишком много попыток входа. Подождите и попробуйте снова"
+    },
+    "genericAuthError": {
+        "message": "Неожиданная ошибка авторизации :("
+    },
+    "copy": {
+        "message": "Скопировать"
+    },
+    "quizCompletionMessage": {
+        "message": "Этот тест был решен {count} раз(а)"
+    },
+    "openQuizViewMessage": {
+        "message": "Открыть банк вопросов"
+    },
+    "quizBoardPageIncompatible": {
+        "message": "Не удалось получить все необходимые данные. Попробуйте перезагрузить страницу"
+    },
+    "noQuestionSolution": {
+        "message": "Пока нет ответов"
+    },
+    "questionNotSupportedMessage": {
+        "message": "Не поддерживается"
+    },
+    "documentation": {
+        "message": "Документация"
+    },
+    "aiSolveBadgeIdle": {
+        "message": "✨ Спросить ИИ"
+    },
+    "aiSolveBadgeLoading": {
+        "message": "⏳ ИИ думает..."
+    },
+    "aiSolveBadgeDone": {
+        "message": "✨ Объяснение ИИ"
+    },
+    "aiSolveBadgeError": {
+        "message": "⚠ Ошибка"
+    },
+    "aiSolveNoReasoning": {
+        "message": "ИИ не нашёл решения для этого вопроса"
+    },
+    "aiSolveUnknownError": {
+        "message": "Неизвестная ошибка"
+    },
+    "aiSolveTimeout": {
+        "message": "Превышено время ожидания (150 сек)"
+    },
+    "aiSolveServiceUnavailable": {
+        "message": "Сервис ИИ временно недоступен"
+    },
+    "aiSolveRetry": {
+        "message": "↻ Попробовать снова"
+    },
+    "aiSolveShowPreviousAnswer": {
+        "message": "Показать прошлый ответ"
+    },
+    "aiSuggestions": {
+        "message": "ИИ Рекомендации"
+    },
+    "aiSolveButtonLabel": {
+        "message": "Получить совет от ИИ"
+    },
+    "aiSolveAdviceTitle": {
+        "message": "Совет агента"
+    },
+    "aiSolveAdviceHint": {
+        "message": "Совет появился в палочке ✨"
+    },
+    "aiSolveAdviceHintManual": {
+        "message": "Автоподстановка недоступна, введите ответ вручную"
+    },
+    "aiSolveRegenerateLabel": {
+        "message": "Перерешать"
+    },
+    "aiSolveRegenerateWarning": {
+        "message": "Агент решит заново — кредиты спишутся ещё раз."
+    },
+    "aiSolveRegenerateConfirm": {
+        "message": "Перерешать"
+    },
+    "aiSolveRegenerateCancel": {
+        "message": "Отмена"
+    },
+    "aiSolveWebSearchLabel": {
+        "message": "Веб-поиск"
+    },
+    "aiSolveErrorTitle": {
+        "message": "Не удалось решить"
+    },
+    "aiSolveErrorSessionExpired": {
+        "message": "Сессия истекла, войдите заново"
+    },
+    "aiSolveErrorUnparsable": {
+        "message": "Вопрос не удалось распознать, он не может быть решён"
+    },
+    "aiSolveErrorInsufficientCredits": {
+        "message": "Недостаточно кредитов. Баланс: $1"
+    },
+    "aiSolveErrorSuspended": {
+        "message": "Доступ к ИИ-решению приостановлен, обратитесь в поддержку"
+    },
+    "aiSolveErrorQuarantined": {
+        "message": "Вопрос временно недоступен для решения"
+    },
+    "aiSolveErrorTooLarge": {
+        "message": "Вопрос слишком большой для решения"
+    },
+    "aiSolveErrorImagesTooLarge": {
+        "message": "Изображения вопроса слишком большие для отправки ИИ"
+    },
+    "aiSolveErrorImagesLimit": {
+        "message": "В вопросе слишком много изображений или они слишком большие для решения"
+    },
+    "aiSolveErrorImagesLoadFailed": {
+        "message": "Не удалось загрузить изображения вопроса"
+    },
+    "aiSolveErrorScreenshotFailed": {
+        "message": "Не удалось сделать снимок вопроса"
+    },
+    "aiSolveErrorConcurrent": {
+        "message": "Слишком много одновременных решений — дождитесь завершения"
+    },
+    "aiSolveErrorCooldown": {
+        "message": "Решение временно недоступно"
+    },
+    "aiSolveErrorTemporary": {
+        "message": "Временная ошибка, попробуйте ещё раз"
+    },
+    "aiSolveErrorTimeout": {
+        "message": "ИИ думает дольше обычного, ответа не дождались — попробуйте ещё раз"
+    },
+    "aiSolveErrorNoResult": {
+        "message": "Не получилось решить вопрос — попробуйте ещё раз"
+    },
+    "aiSolveCooldownCountdown": {
+        "message": "Повтор будет доступен через $1 с"
+    },
+    "aiSolveTopUp": {
+        "message": "Пополнить баланс"
+    },
+    "aiSolveAuthOfferTitle": {
+        "message": "ИИ-решение"
+    },
+    "aiSolveAuthOfferText": {
+        "message": "Войдите в расширение, чтобы решать вопросы с помощью ИИ"
+    },
+    "aiSolveAuthLogin": {
+        "message": "Войти"
+    },
+    "aiSolveAuthRegister": {
+        "message": "Зарегистрироваться"
+    },
+    "aiSolveAuthFallback": {
+        "message": "Нажмите на иконку расширения в панели браузера и войдите в аккаунт"
+    },
+    "authRegistrationLink": {
+        "message": "Нет аккаунта? Регистрация тут!"
+    },
+    "authProfile": {
+        "message": "Личный кабинет"
+    },
+    "authLogout": {
+        "message": "Выйти"
+    },
+    "authProVersion": {
+        "message": "Расширенная версия"
+    },
+    "authBasicVersion": {
+        "message": "Базовая версия"
+    },
+    "webAuthHeading": {
+        "message": "Завершите вход на сайте"
+    },
+    "webAuthCancel": {
+        "message": "Отменить вход"
+    },
+    "webAuthHome": {
+        "message": "На главную"
+    },
+    "quizUiMenu": {
+        "message": "Меню"
+    },
+    "quizUiHeading": {
+        "message": "Где показывать подсказки"
+    },
+    "quizUiSite": {
+        "message": "Этот сайт"
+    },
+    "quizUiAll": {
+        "message": "Все сайты"
+    },
+    "quizUiAllHint": {
+        "message": "Для сайтов без отдельной настройки"
+    },
+    "quizUiDefault": {
+        "message": "По умолчанию"
+    },
+    "quizUiNowClassic": {
+        "message": "По общим правилам — на странице теста."
+    },
+    "quizUiNowExtension": {
+        "message": "По общим правилам — в SyncShare."
+    },
+    "quizUiAutomatic": {
+        "message": "SyncShare подберёт способ для каждого сайта."
+    },
+    "quizUiClassic": {
+        "message": "На странице теста"
+    },
+    "quizUiWands": {
+        "message": "Палочки рядом с вариантами ответа."
+    },
+    "quizUiNoAuto": {
+        "message": "Палочки без автоматического переключения."
+    },
+    "quizUiPreferExtension": {
+        "message": "Рекомендуем SyncShare. Режим не сменится сам."
+    },
+    "quizUiExtension": {
+        "message": "В SyncShare"
+    },
+    "quizUiAutoScroll": {
+        "message": "Прокручивать Moodle к выбранному вопросу"
+    },
+    "quizUiBeta": {
+        "message": "Бета"
+    },
+    "quizUiGuide": {
+        "message": "Что такое режим «В SyncShare» (Бета)?"
+    },
+    "quizUiMobile": {
+        "message": "Нажмите значок SyncShare. Палочек на тесте не будет."
+    },
+    "quizUiDesktop": {
+        "message": "В боковой панели или в окне расширения. Без палочек."
+    },
+    "quizUiFeedback": {
+        "message": "Нашли ошибку или есть идея?"
+    },
+    "quizUiDone": {
+        "message": "Готово"
+    },
+    "quizUiLoading": {
+        "message": "Загружаем настройки…"
+    },
+    "quizUiLoadError": {
+        "message": "Не удалось загрузить настройки."
+    },
+    "quizUiSiteChanged": {
+        "message": "Вкладка изменилась. Откройте настройки заново."
+    }
+}

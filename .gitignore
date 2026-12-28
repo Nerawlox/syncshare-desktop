@@ -1,0 +1,9 @@
+native.json
+source/node_modules/
+source/target/
+source/dist/
+source/gen/
+*.log
+.env*
+*.pfx
+*.key

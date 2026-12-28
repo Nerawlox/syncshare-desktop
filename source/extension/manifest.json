@@ -1,0 +1,96 @@
+{
+  "name": "SyncShare Desktop",
+  "description": "__MSG_extensionDescription__",
+  "version": "2.25.0.2",
+  "homepage_url": "https://syncshare.ru/",
+  "author": "Naloaty <syncshare.ext@gmail.com>",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/logo@16.png",
+    "24": "icons/logo@24.png",
+    "32": "icons/logo@32.png",
+    "64": "icons/logo@64.png",
+    "128": "icons/logo@128.png"
+  },
+  "manifest_version": 2,
+  "permissions": [
+    "storage",
+    "contextMenus",
+    "*://*/*",
+    "nativeMessaging"
+  ],
+  "content_security_policy": "default-src 'self'; img-src data:; connect-src 'self' https://syncshare.ru/api/ https:;",
+  "background": {
+    "scripts": [
+      "js/commons.js",
+      "js/background.js",
+      "launch.js"
+    ]
+  },
+  "sidebar_action": {
+    "default_title": "SyncShare",
+    "default_panel": "html/popup/sidebar.html",
+    "open_at_install": false
+  },
+  "browser_action": {
+    "default_icon": {
+      "16": "icons/logo@16.png",
+      "24": "icons/logo@24.png",
+      "32": "icons/logo@32.png",
+      "64": "icons/logo@64.png",
+      "128": "icons/logo@128.png"
+    },
+    "default_title": "SyncShare Desktop"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "data_collection_permissions": {
+        "required": [
+          "personallyIdentifyingInfo",
+          "authenticationInfo",
+          "websiteContent",
+          "websiteActivity",
+          "browsingActivity"
+        ],
+        "optional": [
+          "technicalAndInteraction"
+        ]
+      },
+      "id": "syncshare-window@local.invalid"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*/*mod/quiz/attempt.php*",
+        "*://*/*mod/quiz/review.php*"
+      ],
+      "js": [
+        "desktop.js",
+        "js/commons.js",
+        "js/quiz_attempt.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://*/*mod/quiz/summary.php*"
+      ],
+      "js": [
+        "js/commons.js",
+        "js/quiz_overview.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://*/*mod/quiz/view.php*"
+      ],
+      "js": [
+        "js/commons.js",
+        "js/quiz_board.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

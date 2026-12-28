@@ -1,0 +1,49 @@
+{
+  "productName": "SyncShare Desktop",
+  "version": "1.1.0",
+  "identifier": "local.syncshare.desktop",
+  "build": {
+    "frontendDist": "dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "SyncShare Desktop",
+        "width": 404,
+        "height": 62,
+        "center": true,
+        "transparent": true,
+        "decorations": false,
+        "shadow": false,
+        "resizable": false,
+        "alwaysOnTop": true, "skipTaskbar": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src ipc: http://ipc.localhost",
+      "capabilities": [
+        {
+          "identifier": "main",
+          "windows": [
+            "main"
+          ],
+          "permissions": [
+            "core:default",
+            "core:window:allow-set-always-on-top",
+            "core:window:allow-start-dragging",
+            "core:window:allow-hide",
+            "core:window:allow-set-size"
+          ]
+        }
+      ]
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "icon.ico"
+    ]
+  }
+}
+
+

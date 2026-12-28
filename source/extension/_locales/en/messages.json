@@ -1,0 +1,644 @@
+{
+    "extensionDescription": {
+        "message": "Synchronize and share right answers to Moodle quizzes."
+    },
+    "answersPrompt": {
+        "message": "Question"
+    },
+    "answersPromptInMoodle": {
+        "message": "See the question in Moodle."
+    },
+    "answersImageLoading": {
+        "message": "Opening image…"
+    },
+    "answersQuizOverview": {
+        "message": "Quiz overview"
+    },
+    "answersQuizSummary": {
+        "message": "Attempt summary"
+    },
+    "answersQuizReview": {
+        "message": "Attempt review"
+    },
+    "answersQuizAttempt": {
+        "message": "Quiz attempt"
+    },
+    "answersQuizCourse": {
+        "message": "Course “$1”"
+    },
+    "answersQuizReady": {
+        "message": "Page recognized"
+    },
+    "answersQuizCompletions": {
+        "message": "Attempts in SyncShare"
+    },
+    "answersCompletionsError": {
+        "message": "Couldn’t load the attempt count."
+    },
+    "answersCheckAgain": {
+        "message": "Check again"
+    },
+    "answersMaintenance": {
+        "message": "SyncShare is undergoing maintenance. Answers may be temporarily unavailable."
+    },
+    "answersBusy": {
+        "message": "SyncShare is busy. Answers may take longer to load."
+    },
+    "answersServiceError": {
+        "message": "Couldn’t reach SyncShare. Check your internet connection."
+    },
+    "answersParallelAttempts": {
+        "message": "SyncShare detected a change of quiz or account. If you have several attempts open, work on one at a time."
+    },
+    "answersQuizIncompatible": {
+        "message": "Couldn’t recognize this quiz page"
+    },
+    "answersQuizError": {
+        "message": "Couldn’t read this quiz page"
+    },
+    "answersQuizHelp": {
+        "message": "If you think this page should be supported, please let us know."
+    },
+    "answersQuizSupport": {
+        "message": "Contact support"
+    },
+    "answersQuizSummaryHint": {
+        "message": "You’re on the page before submission. Return to the questions in Moodle to see suggestions."
+    },
+    "answersQuizReviewHint": {
+        "message": "This attempt is over. You can review your results in Moodle."
+    },
+    "answersSecureSidebar": {
+        "message": "The quiz may open in a separate window. If it does, hints will appear in the sidebar of the window with the quiz overview."
+    },
+    "answersSecurePopup": {
+        "message": "The quiz may open in a separate window. If it does, switch to the window with the quiz overview and open SyncShare there."
+    },
+    "answersSecureRetryHint": {
+        "message": "If your attempt is already open, try reconnecting. If the questions still don’t appear, reload the page in the quiz window."
+    },
+    "answersSecureWindow": {
+        "message": "Quiz open in a separate window"
+    },
+    "answersSecureFocus": {
+        "message": "Go to quiz"
+    },
+    "answersStandby": {
+        "message": "Answers will appear here"
+    },
+    "answersStandbySidebar": {
+        "message": "Start or resume a quiz attempt in Moodle. This panel will follow the current question."
+    },
+    "answersStandbyPopup": {
+        "message": "Start or resume a quiz attempt in Moodle, then open SyncShare."
+    },
+    "answersDisconnected": {
+        "message": "Can’t reach the quiz page. Check SyncShare’s access to this site."
+    },
+    "answersReconnect": {
+        "message": "Reconnect"
+    },
+    "answersConnecting": {
+        "message": "Checking the quiz page…"
+    },
+    "answersSources": {
+        "message": "Answer source"
+    },
+    "answersStatistics": {
+        "message": "Answers from other attempts"
+    },
+    "answersCount": {
+        "message": "Attempts · $1"
+    },
+    "answersPair": {
+        "message": "Pair $1"
+    },
+    "answersGap": {
+        "message": "Blank $1"
+    },
+    "answersOption": {
+        "message": "Option $1"
+    },
+    "answersUnknown": {
+        "message": "Not graded"
+    },
+    "answersWasChecked": {
+        "message": "Selected"
+    },
+    "answersWasUnchecked": {
+        "message": "Left unchecked"
+    },
+    "answersAi": {
+        "message": "AI answer"
+    },
+    "answersUnsupportedOption": {
+        "message": "Question $1 · manual"
+    },
+    "answersUnsupported": {
+        "message": "Question $1 is unsupported"
+    },
+    "answersUnsupportedHint": {
+        "message": "No suggestions are available for this type yet. Enter your answer in Moodle."
+    },
+    "answersManualQuestion": {
+        "message": "Question $1 · manual entry"
+    },
+    "answersManualHint": {
+        "message": "AI can explain the solution. Enter your answer in Moodle yourself."
+    },
+    "answersPreviousAi": {
+        "message": "Previous AI answer"
+    },
+    "answersSidebar": {
+        "message": "Open side panel"
+    },
+    "answersPanelError": {
+        "message": "Could not open the panel. You can use this window instead."
+    },
+    "answersClassic": {
+        "message": "Hints are set to appear on the quiz page. Select Change to see them in SyncShare."
+    },
+    "answersExpand": {
+        "message": "Show full question"
+    },
+    "answersCollapse": {
+        "message": "Collapse question"
+    },
+    "answersImages": {
+        "message": "Images ($1)"
+    },
+    "answersImage": {
+        "message": "Image $1"
+    },
+    "answersImageUnavailable": {
+        "message": "Preview unavailable. View the image in Moodle."
+    },
+    "answersPopup": {
+        "message": "Hints"
+    },
+    "answersOpen": {
+        "message": "Open hints"
+    },
+    "answersChange": {
+        "message": "Change"
+    },
+    "answersDismiss": {
+        "message": "Dismiss suggestion"
+    },
+    "answersEnableSite": {
+        "message": "Enable for this site"
+    },
+    "answersRecommend": {
+        "message": "If you can’t see the wands, open hints in SyncShare."
+    },
+    "answersAutomatic": {
+        "message": "Hints automatically open in SyncShare on this site."
+    },
+    "answersSwitched": {
+        "message": "Hints couldn’t appear on the quiz page. We’ve changed how they’re shown on this site."
+    },
+    "answersSwitchFailed": {
+        "message": "Hints couldn’t appear on the quiz page. They’re available here, but we couldn’t save this preference for the site."
+    },
+    "answersSaveError": {
+        "message": "Couldn’t save the mode. Try again."
+    },
+    "answersLoading": {
+        "message": "Loading answers…"
+    },
+    "answersFailed": {
+        "message": "Could not apply the answer. Check that the field is still available in Moodle."
+    },
+    "answersStale": {
+        "message": "The question changed. Find it again."
+    },
+    "answersUnavailable": {
+        "message": "No questions found on this attempt page."
+    },
+    "answersRefresh": {
+        "message": "Find questions"
+    },
+    "answersPrevious": {
+        "message": "Previous question"
+    },
+    "answersNext": {
+        "message": "Next question"
+    },
+    "answersQuestion": {
+        "message": "Question $1"
+    },
+    "answersReloadHint": {
+        "message": "Save your answers and reload the Moodle quiz page for the change to take effect."
+    },
+    "answersReload": {
+        "message": "Reload page"
+    },
+    "answersReloadFailed": {
+        "message": "Please reload the page manually."
+    },
+    "answersLoadError": {
+        "message": "Couldn’t load the answers."
+    },
+    "answersRetry": {
+        "message": "Try again"
+    },
+    "answersCorrect": {
+        "message": "Correct"
+    },
+    "answersPartial": {
+        "message": "Partly correct"
+    },
+    "answersIncorrect": {
+        "message": "Incorrect"
+    },
+    "answersManual": {
+        "message": "View only"
+    },
+    "answersCheck": {
+        "message": "Select"
+    },
+    "answersUncheck": {
+        "message": "Leave unchecked"
+    },
+    "answersShowCode": {
+        "message": "View code"
+    },
+    "answersApply": {
+        "message": "Apply"
+    },
+    "answersApplied": {
+        "message": "Applied"
+    },
+    "answersCopied": {
+        "message": "Copied"
+    },
+    "answersCopyError": {
+        "message": "Copy manually"
+    },
+    "magicMenuSuggestions": {
+        "message": "Suggestions"
+    },
+    "magicMenuSubmissions": {
+        "message": "Submissions"
+    },
+    "gotIt": {
+        "message": "Got it"
+    },
+    "donate": {
+        "message": "Donate"
+    },
+    "changelogTitle": {
+        "message": "SyncShare: Update"
+    },
+    "changelogContent": {
+        "message": "What's new?<br><br>- Added the ability to preview the list of test questions, as well as answers and statistics*.<br>- Implemented additional measures against extension detection.<br>- Fixed some bugs and improved the overall stability of the extension.<br><br>* Will become available soon for users of the extended version.</br></br>P.S. If you encounter any blocking of the extension in your Moodle system, please contact us at syncshare.ext@gmail.com</br></br>P.P.S. You can learn more about the features of the extended version <b><a href=\"https://syncshare.naloaty.me/docs/account/features/\" target=\"_blank\">here</a>.</b>"
+    },
+    "serviceUnreachableTitle": {
+        "message": "SyncShare: Something went wrong..."
+    },
+    "serviceUnreachableContent": {
+        "message": "Failed to check SyncShare service status.<br><br>Possible reasons:<br>– Your Internet connection is too slow;<br>– The SyncShare service is currently in high demand;<br>– Your Internet Service Provider is blocking access to the SyncShare service;<br>– SyncShare service is currently under maintenance;<br>– We've screwed up somewhere - we'll fix it someday ;)<br><br>What can you do?<br>– Try to reload the page to check the status again;<br> – Try to use a proxy-server or VPN;<br>– Contact us: support@syncshare.ru (please attach diagnostics file: Menu -> «Диагностика» -> «Скачать»)."
+    },
+    "highDemandTitle": {
+        "message": "SyncShare: High Load"
+    },
+    "highDemandContent": {
+        "message": "The SyncShare services are currently experiencing a heavy load, which may cause the extension to not work partially. Thank you for your understanding.<br><br>P.S. Unfortunately, we cannot afford to scale the SyncShare infrastructure due to lack of funding. However, if you like this extension and want to support further work and development of the project, you can do it <b><a href=\"https://syncshare.naloaty.me/#donation\" target=\"_blank\">here</a></b> or by clicking on the button below, as well as in the settings menu.<br>"
+    },
+    "maintenanceTitle": {
+        "message": "SyncShare: Maintenance"
+    },
+    "maintenanceContent": {
+        "message": "Maintenance work to improve SyncShare services is currently underway. The extension may not work for some time. Thank you for your understanding."
+    },
+    "update": {
+        "message": "Update"
+    },
+    "updateAvailableTitle": {
+        "message": "SyncShare: Update Available"
+    },
+    "updateAvailableContent": {
+        "message": "Please be advised that a new version of SyncShare is available. For some reason your browser has not installed the update automatically. We recommend doing the update manually, as the current version will soon stop working."
+    },
+    "installTitle": {
+        "message": "SyncShare: (づ｡◕‿‿◕｡)づ"
+    },
+    "installContent": {
+        "message": "Hi!<br><br>Thank you for installing our web extension. To learn about all the features of SyncShare, we highly recommend that you read the documentation at the <b><a href=\"https://syncshare.naloaty.me/docs\" target=\"_blank\">link</a></b>.<br><br>P.S. A link to the documentation is always available in the <b><a href=\"https://syncshare.naloaty.me/docs/features/settings/\" target=\"_blank\">settings menu</a></b>."
+    },
+    "parallelAttemptsTitle": {
+        "message": "SyncShare: Critical Error"
+    },
+    "parallelAttemptsContent": {
+        "message": "Internal SyncShare state tell us that you are trying to solve several quizzes at the same time. We <b>highly recommend</b> that you do not do this as it will cause SyncShare to not work properly.<br><br>Thank you for your understanding.<br><br>P.S. If you think that this message has appeared in error, please report it to the address listed in the settings menu."
+    },
+    "syncshare": {
+        "message": "SyncShare"
+    },
+    "checkingStatusContent": {
+        "message": "Checking the service status..."
+    },
+    "serviceReachableContent": {
+        "message": "Service is online!"
+    },
+    "headHuntContent": {
+        "message": "Hi! If you are good with JavaScript and Node.js and want to improve SyncShare in any way, we are inviting you to join us. Contact us \uD83D\uDC49 syncshare.ext@gmail.com \uD83D\uDC48"
+    },
+    "proStatusNotAvailable": {
+        "message": "Basic functionality only."
+    },
+    "invalidLoginOrPassword": {
+        "message": "Wrong login or password"
+    },
+    "authHeading": {
+        "message": "Sign in to SyncShare"
+    },
+    "authUsername": {
+        "message": "Username or email"
+    },
+    "authPassword": {
+        "message": "Password"
+    },
+    "authOneTest": {
+        "message": "Only for one quiz"
+    },
+    "authSubmit": {
+        "message": "Sign in"
+    },
+    "authBack": {
+        "message": "Back"
+    },
+    "webAuthRetry": {
+        "message": "Start sign-in again"
+    },
+    "authSignInViaWebsite": {
+        "message": "Sign in via the website"
+    },
+    "authUsePassword": {
+        "message": "Sign in with a password"
+    },
+    "webAuthPending": {
+        "message": "If you lost the tab or sign-in did not finish, start again"
+    },
+    "webAuthCancelled": {
+        "message": "Sign-in cancelled. You can try again"
+    },
+    "webAuthInvalidCallback": {
+        "message": "SyncShare returned an invalid sign-in response. Try again"
+    },
+    "webAuthInterrupted": {
+        "message": "Sign-in was interrupted or timed out. Start again"
+    },
+    "authRateLimited": {
+        "message": "Too many sign-in attempts. Wait a moment and try again"
+    },
+    "genericAuthError": {
+        "message": "Unexpected auth error :("
+    },
+    "copy": {
+        "message": "Copy"
+    },
+    "quizCompletionMessage": {
+        "message": "This quiz has been solved {count} time(s)"
+    },
+    "openQuizViewMessage": {
+        "message": "Open question bank"
+    },
+    "quizBoardPageIncompatible": {
+        "message": "Failed to obtain all required data. Try reloading the page."
+    },
+    "noQuestionSolution": {
+        "message": "No answer yet"
+    },
+    "questionNotSupportedMessage": {
+        "message": "Question unsupported"
+    },
+    "documentation": {
+        "message": "Documentation"
+    },
+    "aiSolveBadgeIdle": {
+        "message": "✨ Ask AI"
+    },
+    "aiSolveBadgeLoading": {
+        "message": "⏳ Thinking..."
+    },
+    "aiSolveBadgeDone": {
+        "message": "✨ AI Reasoning"
+    },
+    "aiSolveBadgeError": {
+        "message": "⚠ Error"
+    },
+    "aiSolveNoReasoning": {
+        "message": "AI found no solution for this question"
+    },
+    "aiSolveUnknownError": {
+        "message": "Unknown error"
+    },
+    "aiSolveTimeout": {
+        "message": "Request timed out (150 sec)"
+    },
+    "aiSolveServiceUnavailable": {
+        "message": "AI service is temporarily unavailable"
+    },
+    "aiSolveRetry": {
+        "message": "↻ Try again"
+    },
+    "aiSolveShowPreviousAnswer": {
+        "message": "Show previous answer"
+    },
+    "aiSuggestions": {
+        "message": "AI Suggestions"
+    },
+    "aiSolveButtonLabel": {
+        "message": "Get advice from AI"
+    },
+    "aiSolveAdviceTitle": {
+        "message": "Agent's advice"
+    },
+    "aiSolveAdviceHint": {
+        "message": "The advice appeared in the wand ✨"
+    },
+    "aiSolveAdviceHintManual": {
+        "message": "Autofill is not available, enter the answer manually"
+    },
+    "aiSolveRegenerateLabel": {
+        "message": "Solve again"
+    },
+    "aiSolveRegenerateWarning": {
+        "message": "The agent will solve it again — credits will be charged once more."
+    },
+    "aiSolveRegenerateConfirm": {
+        "message": "Solve again"
+    },
+    "aiSolveRegenerateCancel": {
+        "message": "Cancel"
+    },
+    "aiSolveWebSearchLabel": {
+        "message": "Web search"
+    },
+    "aiSolveErrorTitle": {
+        "message": "Failed to solve"
+    },
+    "aiSolveErrorSessionExpired": {
+        "message": "Session expired, please sign in again"
+    },
+    "aiSolveErrorUnparsable": {
+        "message": "The question could not be parsed and cannot be solved"
+    },
+    "aiSolveErrorInsufficientCredits": {
+        "message": "Not enough credits. Balance: $1"
+    },
+    "aiSolveErrorSuspended": {
+        "message": "AI solving access is suspended, please contact support"
+    },
+    "aiSolveErrorQuarantined": {
+        "message": "This question is temporarily unavailable for solving"
+    },
+    "aiSolveErrorTooLarge": {
+        "message": "The question is too large to solve"
+    },
+    "aiSolveErrorImagesTooLarge": {
+        "message": "The question images are too large to send to the AI"
+    },
+    "aiSolveErrorImagesLimit": {
+        "message": "The question has too many images or they are too large to solve"
+    },
+    "aiSolveErrorImagesLoadFailed": {
+        "message": "Failed to load the question images"
+    },
+    "aiSolveErrorScreenshotFailed": {
+        "message": "Failed to capture the question"
+    },
+    "aiSolveErrorConcurrent": {
+        "message": "Too many concurrent solves — wait for the current ones to finish"
+    },
+    "aiSolveErrorCooldown": {
+        "message": "Solving is temporarily unavailable"
+    },
+    "aiSolveErrorTemporary": {
+        "message": "Temporary error, please try again"
+    },
+    "aiSolveErrorTimeout": {
+        "message": "The AI is taking longer than usual and we didn't get an answer — please try again"
+    },
+    "aiSolveErrorNoResult": {
+        "message": "Couldn't solve the question — please try again"
+    },
+    "aiSolveCooldownCountdown": {
+        "message": "Retry available in $1 s"
+    },
+    "aiSolveTopUp": {
+        "message": "Top up balance"
+    },
+    "aiSolveAuthOfferTitle": {
+        "message": "AI solving"
+    },
+    "aiSolveAuthOfferText": {
+        "message": "Sign in to the extension to solve questions with AI"
+    },
+    "aiSolveAuthLogin": {
+        "message": "Sign in"
+    },
+    "aiSolveAuthRegister": {
+        "message": "Sign up"
+    },
+    "aiSolveAuthFallback": {
+        "message": "Click the extension icon in the browser toolbar and sign in"
+    },
+    "authRegistrationLink": {
+        "message": "No account? Register here!"
+    },
+    "authProfile": {
+        "message": "Account"
+    },
+    "authLogout": {
+        "message": "Sign out"
+    },
+    "authProVersion": {
+        "message": "Pro version"
+    },
+    "authBasicVersion": {
+        "message": "Basic version"
+    },
+    "webAuthHeading": {
+        "message": "Complete sign-in on the website"
+    },
+    "webAuthCancel": {
+        "message": "Cancel sign-in"
+    },
+    "webAuthHome": {
+        "message": "Back to home"
+    },
+    "quizUiMenu": {
+        "message": "Menu"
+    },
+    "quizUiHeading": {
+        "message": "Where to show hints"
+    },
+    "quizUiSite": {
+        "message": "This site"
+    },
+    "quizUiAll": {
+        "message": "All sites"
+    },
+    "quizUiAllHint": {
+        "message": "For sites without their own setting"
+    },
+    "quizUiDefault": {
+        "message": "Default"
+    },
+    "quizUiNowClassic": {
+        "message": "Use the default for this site — on the quiz page."
+    },
+    "quizUiNowExtension": {
+        "message": "Use the default for this site — in SyncShare."
+    },
+    "quizUiAutomatic": {
+        "message": "SyncShare chooses where to show hints for each site."
+    },
+    "quizUiClassic": {
+        "message": "On the quiz page"
+    },
+    "quizUiWands": {
+        "message": "Wands next to the answers."
+    },
+    "quizUiNoAuto": {
+        "message": "Show wands. Never switch automatically."
+    },
+    "quizUiPreferExtension": {
+        "message": "SyncShare is recommended here. Auto-switching is off."
+    },
+    "quizUiExtension": {
+        "message": "In SyncShare"
+    },
+    "quizUiAutoScroll": {
+        "message": "Scroll Moodle to the selected question"
+    },
+    "quizUiBeta": {
+        "message": "Beta"
+    },
+    "quizUiGuide": {
+        "message": "What is “In SyncShare” mode (Beta)? Guide in Russian"
+    },
+    "quizUiMobile": {
+        "message": "Tap the SyncShare icon. No wands on the quiz page."
+    },
+    "quizUiDesktop": {
+        "message": "In the sidebar or popup. No wands on the quiz page."
+    },
+    "quizUiFeedback": {
+        "message": "Found a bug or have an idea?"
+    },
+    "quizUiDone": {
+        "message": "Done"
+    },
+    "quizUiLoading": {
+        "message": "Loading settings…"
+    },
+    "quizUiLoadError": {
+        "message": "Couldn’t load settings."
+    },
+    "quizUiSiteChanged": {
+        "message": "The tab changed. Reopen settings."
+    }
+}

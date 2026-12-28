@@ -1,0 +1,21 @@
+[package]
+name="syncshare-desktop"
+version="1.0.0"
+edition="2021"
+build="build.rs"
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 1
+strip = true
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
