@@ -3,7 +3,7 @@ use std::{io::{self, Read, Write}, sync::Mutex};
 use serde_json::Value;
 use tauri::{Manager, State};
 use tauri::{
-    menu::{Menu, MenuItem},
+    menu::{Menu, MenuItem, CheckMenuItem},
     tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent},
     AppHandle,
 };
@@ -26,17 +26,49 @@ fn toggle_island(app: &AppHandle) {
     }
 }
 
+#[cfg(windows)]
+fn capture_excluded(window: &tauri::WebviewWindow) -> bool {
+    #[link(name = "user32")]
+    extern "system" {
+        fn GetWindowDisplayAffinity(hwnd: *mut std::ffi::c_void, affinity: *mut u32) -> i32;
+    }
+    let Ok(hwnd) = window.hwnd() else { return false };
+    let mut affinity = 0;
+    // WDA_MONITOR masks the window. Only accept WDA_EXCLUDEFROMCAPTURE.
+    unsafe { GetWindowDisplayAffinity(hwnd.0, &mut affinity) != 0 && affinity == 0x11 }
+}
+
+#[cfg(not(windows))]
+fn capture_excluded(_: &tauri::WebviewWindow) -> bool { false }
 fn install_tray(app: &tauri::App) -> tauri::Result<()> {
     let toggle = MenuItem::with_id(app, "toggle", "Показать или скрыть островок", true, None::<&str>)?;
     let quit = MenuItem::with_id(app, "quit", "Выйти из SyncShare", true, None::<&str>)?;
-    let menu = Menu::with_items(app, &[&toggle, &quit])?;
+    let window = app.get_webview_window("main").expect("main window");
+    let available = capture_excluded(&window);
+    if !available {
+        window.set_content_protected(false)?;
+    }
+    let protection = CheckMenuItem::with_id(
+        app, "capture", if available { "Исключать окно из захвата" } else { "Исключение из захвата недоступно" },
+        available, available, None::<&str>,
+    )?;
+    let menu = Menu::with_items(app, &[&toggle, &protection, &quit])?;
     TrayIconBuilder::with_id("syncshare")
         .tooltip("SyncShare Desktop")
         .icon(app.default_window_icon().expect("Missing icon.ico").clone())
         .menu(&menu)
         .show_menu_on_left_click(false)
-        .on_menu_event(|app, event| match event.id().as_ref() {
+        .on_menu_event(move |app, event| match event.id().as_ref() {
             "toggle" => toggle_island(app),
+            "capture" => {
+                let requested = protection.is_checked().unwrap_or(false);
+                let result = window.set_content_protected(requested);
+                let enabled = capture_excluded(&window);
+                if result.is_err() || enabled != requested {
+                    if !enabled { let _ = window.set_content_protected(false); }
+                    let _ = protection.set_checked(enabled);
+                }
+            }
             "quit" => app.exit(0),
             _ => {}
         })
@@ -93,4 +125,3 @@ fn main(){
    Ok(())
  }).run(tauri::generate_context!()).expect("SyncShare Desktop");
 }
-

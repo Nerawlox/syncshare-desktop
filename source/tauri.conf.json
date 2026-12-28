@@ -1,6 +1,6 @@
 {
   "productName": "SyncShare Desktop",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "identifier": "local.syncshare.desktop",
   "build": {
     "frontendDist": "dist"
@@ -16,7 +16,9 @@
         "decorations": false,
         "shadow": false,
         "resizable": false,
-        "alwaysOnTop": true, "skipTaskbar": true
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "contentProtected": true
       }
     ],
     "security": {
@@ -45,5 +47,3 @@
     ]
   }
 }
-
-
